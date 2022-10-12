@@ -1,0 +1,29 @@
+---
+import ThemeToggle from "../components/ThemeToggle.astro";
+import Greeting from "../components/Greeting.vue";
+import AboutMe from "../components/AboutMe.vue";
+import Skills from "../components/Skills.vue";
+import Footer from "../components/Footer.vue";
+---
+
+<div class="root font-medium text-xl font-sans leading-6 antialiased bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50;">
+	<ThemeToggle client:load />
+	<div>
+		<Greeting />
+		<AboutMe />
+		<Skills />
+		<Footer />
+	</div>
+</div>
+<style>
+	:root {
+		@apply font-medium text-xl font-sans leading-6 antialiased bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50;
+		/*font-family: Inter, Avenir, Helvetica, Arial, sans-serif;*/
+		font-family: Apercu, "Source Sans Pro", system, system-ui, -apple-system,
+			BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+
+		font-synthesis: none;
+		text-rendering: optimizeLegibility;
+		-webkit-text-size-adjust: 100%;
+	}
+</style>
