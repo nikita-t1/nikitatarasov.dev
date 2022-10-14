@@ -10,9 +10,10 @@
                         <li><a href="https://www.typescriptlang.org/">TypeScript</a></li>
                         <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML?retiredLocale=de">HTML</a></li>
                         <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS?retiredLocale=de">CSS</a></li>
-                        <hr>
+                        <li><hr></li>
                         <li><a href="https://www.oracle.com/java/">Java</a></li>
                         <li><a href="https://kotlinlang.org/">Kotlin</a></li>
+                        <li><hr></li>
                         <li><a href="https://www.python.org/">Python</a></li>
                         <li><a href="https://www.postgresql.org/">SQL</a></li>
                     </ul>
@@ -24,7 +25,7 @@
                         <li><a href="https://nodejs.org/en/">Node.js</a></li>
                         <li><a href="https://nuxtjs.org/">Nuxt</a></li>
                         <li><a href="https://www.prisma.io/">Prisma</a></li>
-                        <hr>
+                        <li><hr></li>
                         <li><a href="https://spring.io/projects/spring-boot">Spring Boot</a></li>
                         <li><a href="https://ktor.io/">Ktor</a></li>
                         <li><a href="https://www.jetbrains.com/lp/compose-mpp/">JetBrains Compose</a></li>
@@ -37,12 +38,12 @@
                     <ul>
                         <li><a href="https://code.visualstudio.com/">VS Code</a></li>
                         <li><a href="https://www.jetbrains.com/de-de/webstorm/">WebStorm</a></li>
-                        <hr>
+                        <li><hr></li>
                         <li><a href="https://gradle.org/">Gradle</a></li>
                         <li><a href="https://maven.apache.org/">Maven</a></li>
                         <li><a href="https://www.jetbrains.com/de-de/idea/">IntelliJ IDEA</a></li>
                         <li><a href="https://www.eclipse.org/ide/">Eclipse IDE</a></li>
-                        <hr>
+                        <li><hr></li>
                         <li><a href="https://git-scm.com/">Git</a></li>
                         <li><a href="https://www.gnu.org/software/bash/">Bash</a></li>
                         <li><a href="https://www.docker.com/">Docker</a></li>
