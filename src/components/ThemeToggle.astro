@@ -17,31 +17,33 @@
 <script>
     const themes = ["light", "dark"];
     const button = document.getElementById("theme-toggle");
-    localStorage.getItem("theme")
+    if(localStorage.getItem("theme") == null){
+        localStorage.setItem("theme", "light")
+        document.documentElement.className = "light";
+    }
 
-    const getThemeCurrent = () => localStorage.getItem("theme") ? localStorage.getItem("theme")! : document.documentElement.className ? document.documentElement.className : "light";
-    const getThemeNext = () => {
-        const themeCurrent = getThemeCurrent();
-        const indexThemeCurrent = themes.indexOf(themeCurrent);
-        return themes[(indexThemeCurrent + 1) % themes.length];
+    const getCurrentTheme = () => localStorage.getItem("theme")!;
+    const getNextTheme = () => {
+        const themeCurrent = getCurrentTheme();
+        return themes.find(theme => theme != themeCurrent)!;
     };
 
     const updateIcon = () => {
-        const themeCurrent = getThemeCurrent();
+        const themeCurrent = getCurrentTheme();
         document
             .getElementById(`theme-toggle-${themeCurrent}-icon`)
             ?.classList.add("hidden");
-        const themeNext = getThemeNext();
+        const themeNext = getNextTheme();
         document
             .getElementById(`theme-toggle-${themeNext}-icon`)
             ?.classList.remove("hidden");
+
         document.documentElement.className = "";
-        document.documentElement.className = themeNext;
+        document.documentElement.className = themeCurrent;
     };
 
     button?.addEventListener("click", () => {
-        const themeNext = getThemeNext();
-
+        const themeNext = getNextTheme();
         localStorage.setItem("theme", themeNext);
         updateIcon();
     });
