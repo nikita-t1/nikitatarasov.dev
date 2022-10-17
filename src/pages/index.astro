@@ -7,14 +7,14 @@ import Footer from "../components/Footer.vue";
 import Layout from "../layout/Layout.astro";
 ---
 
-<Layout>
-	<div class="root font-medium text-xl font-sans leading-6 antialiased bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50;">
-		<ThemeToggle />
+<Layout >
+	<div class="root font-medium text-xl font-sans leading-6 antialiased bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50 transition-colors duration-300">
+		<ThemeToggle class="transition-colors duration-300"/>
 		<div>
-			<Greeting />
-			<AboutMe />
-			<Skills />
-			<Footer />
+			<Greeting class="transition-colors duration-300"/>
+			<AboutMe class="transition-colors duration-300"/>
+			<Skills class="transition-colors duration-300"/>
+			<Footer class="transition-colors duration-300"/>
 		</div>
 	</div>
 </Layout>
