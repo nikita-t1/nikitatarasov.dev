@@ -28,7 +28,7 @@
                         <li><hr></li>
                         <li><a href="https://spring.io/projects/spring-boot">Spring Boot</a></li>
                         <li><a href="https://ktor.io/">Ktor</a></li>
-                        <li><a href="https://www.jetbrains.com/lp/compose-mpp/">JetBrains Compose</a></li>
+                        <li><a href="https://www.jetbrains.com/lp/compose-multiplatform/">Compose Multiplatform</a></li>
                         <li><a href="https://openjfx.io/">JavaFX</a></li>
                         <li><a href="https://hibernate.org/">Hibernate</a></li>
                     </ul>
