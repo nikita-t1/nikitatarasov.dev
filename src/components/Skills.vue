@@ -23,7 +23,7 @@
                     <ul>
                         <li><a href="https://vuejs.org/">Vue</a></li>
                         <li><a href="https://nodejs.org/en/">Node.js</a></li>
-                        <li><a href="https://nuxtjs.org/">Nuxt</a></li>
+                        <li><a href="https://nuxt.com/">Nuxt</a></li>
                         <li><a href="https://www.prisma.io/">Prisma</a></li>
                         <li><hr></li>
                         <li><a href="https://spring.io/projects/spring-boot">Spring Boot</a></li>
