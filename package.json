@@ -13,6 +13,7 @@
   "dependencies": {
     "@astrojs/tailwind": "^2.0.2",
     "@astrojs/vue": "^1.1.0",
+    "animated-cursor": "^1.1.1",
     "astro": "^1.4.7",
     "astro-icon": "^0.7.3",
     "tailwindcss": "^3.1.8",
