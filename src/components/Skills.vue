@@ -108,7 +108,7 @@ hr {
 }
 
 .card {
-    @apply border p-2 rounded w-full mx-1 my-1 sm:my-0 hover:border-blue-500
+    @apply border p-1.5 rounded w-full mx-1 my-1 sm:my-0 hover:border-blue-500
 }
 
 .my-underline{
