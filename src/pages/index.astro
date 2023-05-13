@@ -4,21 +4,58 @@ import Greeting from "../components/Greeting.vue";
 import AboutMe from "../components/AboutMe.vue";
 import Skills from "../components/Skills.vue";
 import Footer from "../components/Footer.vue";
-import AnimatedCursor from "../components/AnimatedCursor.astro";
 import Layout from "../layout/Layout.astro";
 ---
 
-<Layout >
-	<div class="root font-medium text-xl font-sans leading-6 antialiased bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50 transition-colors duration-300">
-		<ThemeToggle class="transition-colors duration-300"/>
-		<AnimatedCursor />
-		<div>
-			<Greeting class="transition-colors duration-300"/>
-			<AboutMe class="transition-colors duration-300"/>
-			<Skills class="transition-colors duration-300"/>
-			<Footer class="transition-colors duration-300"/>
-		</div>
-	</div>
+<Layout>
+    <div class="root font-medium text-xl font-sans leading-6 antialiased bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50 transition-colors duration-300">
+        <ThemeToggle class="transition-colors duration-300"/>
+        <div>
+            <Greeting class="transition-colors duration-300"/>
+            <AboutMe class="transition-colors duration-300"/>
+            <Skills class="transition-colors duration-300"/>
+            <Footer class="transition-colors duration-300"/>
+        </div>
+    </div>
+
+    <!-- Animated Cursor -->
+    <script src="../js/animatedCursor.js"/>
+    <div id="cursor">
+        <div id="cursor-outer"></div>
+        <div id="cursor-inner"></div>
+    </div>
 </Layout>
+
+<script>
+    // Get all the elements with the "section" tag
+    const animateSections = document.querySelectorAll("section");
+
+    // Define a function to check if an element is in the viewport
+    const isInViewport = (element) => {
+        const rect = element.getBoundingClientRect();
+        return (
+            rect.top >= 0 &&
+            rect.left >= 0 &&
+            rect.bottom <=
+            (window.innerHeight || document.documentElement.clientHeight) &&
+            rect.right <= (window.innerWidth || document.documentElement.clientWidth)
+        );
+    };
+
+    // Define a function to check if an element is visible and add the animate class
+    const animateSectionsOnScroll = () => {
+        animateSections.forEach((section) => {
+            if (isInViewport(section)) {
+                section.classList.add("animate");
+
+            }
+        });
+    };
+
+    // Call the function on page load and scroll
+    animateSectionsOnScroll();
+    document.addEventListener("scroll", animateSectionsOnScroll);
+
+</script>
 
 
