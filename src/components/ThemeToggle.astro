@@ -18,8 +18,9 @@
     const themes = ["light", "dark"];
     const button = document.getElementById("theme-toggle");
     if(localStorage.getItem("theme") == null){
-        localStorage.setItem("theme", "light")
-        document.documentElement.className = "light";
+        const getPreferredScheme = () => window?.matchMedia?.('(prefers-color-scheme:dark)')?.matches ? 'dark' : 'light';
+        localStorage.setItem("theme", getPreferredScheme());
+        document.documentElement.className = getPreferredScheme();
     }
 
     const getCurrentTheme = () => localStorage.getItem("theme")!;
