@@ -1,5 +1,5 @@
 <template>
-    <section>
+    <section class="animate">
         <div>Created by Nikita Tarasov in 2023</div>
         <div>
             <button>

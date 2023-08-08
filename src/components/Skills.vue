@@ -1,5 +1,5 @@
 <template>
-  <section class="flex flex-col md:flex-row items-center py-20 max-w-screen-xl leading-10 mx-auto justify-center px-4 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50">
+  <section class="animate flex flex-col md:flex-row items-center py-20 max-w-screen-xl leading-10 mx-auto justify-center px-4 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50">
     <div class="md:pr-24 place-self-start basis-1/3 tracking-widest font-bold">Skills</div>
     <div class="text-sm max-w-md basis-2/3 w-full mt-6 md:mt-0">
       <div class="flex flex-col sm:flex-row justify-between">
