@@ -21,6 +21,12 @@
 import {onMounted, ref} from "vue";
 
 const moin = ref("Moin!")
+const weekday = new Date().getDay();
+onMounted(() => {
+    if(weekday === 3 && moin.value){
+        moin.value = "It's Wednesday my dudes"
+    }
+})
 </script>
 
 <style scoped>
