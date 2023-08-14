@@ -2,7 +2,7 @@
     <div id="main">
         <div>
             <span class="my-4">👋</span>
-            <span class="m-4 italic font-bold tracking-wide text-blue-500 text-2xl">Hi there</span>
+            <span class="m-4 italic font-bold tracking-wide text-blue-500 text-2xl">{{moin}}</span>
         </div>
         <div class="max-w-screen-sm">
             I'm <span>Nikita Tarasov</span>, a self-taught developer from Germany with experience in Full-Stack
@@ -18,7 +18,9 @@
 </template>
 
 <script lang="ts" setup>
+import {onMounted, ref} from "vue";
 
+const moin = ref("Moin!")
 </script>
 
 <style scoped>
