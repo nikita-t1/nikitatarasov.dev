@@ -1,0 +1,89 @@
+<script>
+
+    let found = JSON.parse(localStorage.getItem("found")) || {java: false, shrek: false, mail: false, ssh: false}
+
+    const welcome = "%cWelcome to my website!%c"
+    const thanks = "Thank you for visiting and taking the time to look around.\nI hope you like it!"
+    const more = "For more information, type %chelp%c in the console."
+    const niceDay = "Have a great day! 📣"
+    // console.clear()
+    console.log(welcome + "\n\n" + thanks + "\n\n" + more + "\n\n" + niceDay, "font-size: 2rem; font-weight: bold; color: #3b82f6;", "font-size: 1rem; font-weight: regular;", "font-size: 1rem; font-weight: bold; color: #20C20E;", "font-size: 1rem; font-weight: regular;")
+
+
+    function shrek() {
+        const shrekAscii = `
+⢀⡴⠑⡄⠀⠀⠀⠀⠀⠀⠀⣀⣀⣤⣤⣤⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠸⡇⠀⠿⡀⠀⠀⠀⣀⡴⢿⣿⣿⣿⣿⣿⣿⣿⣷⣦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠑⢄⣠⠾⠁⣀⣄⡈⠙⣿⣿⣿⣿⣿⣿⣿⣿⣆⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⢀⡀⠁⠀⠀⠈⠙⠛⠂⠈⣿⣿⣿⣿⣿⠿⡿⢿⣆⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⢀⡾⣁⣀⠀⠴⠂⠙⣗⡀⠀⢻⣿⣿⠭⢤⣴⣦⣤⣹⠀⠀⠀⢀⢴⣶⣆
+⠀⠀⢀⣾⣿⣿⣿⣷⣮⣽⣾⣿⣥⣴⣿⣿⡿⢂⠔⢚⡿⢿⣿⣦⣴⣾⠁⠸⣼⡿
+⠀⢀⡞⠁⠙⠻⠿⠟⠉⠀⠛⢹⣿⣿⣿⣿⣿⣌⢤⣼⣿⣾⣿⡟⠉⠀⠀⠀⠀⠀
+⠀⣾⣷⣶⠇⠀⠀⣤⣄⣀⡀⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀
+⠀⠉⠈⠉⠀⠀⢦⡈⢻⣿⣿⣿⣶⣶⣶⣶⣤⣽⡹⣿⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠉⠲⣽⡻⢿⣿⣿⣿⣿⣿⣿⣷⣜⣿⣿⣿⡇⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣿⣷⣶⣮⣭⣽⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣀⣀⣈⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠃⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠛⠻⠿⠿⠿⠿⠛⠉`
+
+        console.log(`%c` + shrekAscii + `\n\nShrek is love, Shrek is life`, "font-size: 1rem; font-weight: bold; color: #8cb04e;")
+        found.shrek = true
+        localStorage.setItem("found", JSON.stringify(found))
+        found = JSON.parse(localStorage.getItem("found"))
+    }
+
+    function java() {
+        const javaString =
+            "%cpublic class %cMain %c{\n" +
+            "   %cpublic static void %cmain%c(%cString%c[] args) {\n" +
+            "       %cSystem%c.%cout%c.%cprintln%c(%c\"Hello World!\"%c);\n" +
+            "   }\n" +
+            "}"
+        console.log(javaString, "color:#c678dd;", "color:#d19a66;", "", "color:#c678dd;", "color:#61afef;", "", "color:#e5c07b;", "", "color:#e5c07b;", "", "color:#e06c75;", "", "color:#61afef", "", "color:#98c379", "")
+        found.java = true
+        localStorage.setItem("found", JSON.stringify(found))
+        found = JSON.parse(localStorage.getItem("found"))
+    }
+
+    function mail() {
+        const mailString = "If you found this, you can contact me at %cconsole@nikiktatarsov.dev"
+        console.log(mailString, "color:#61afef;")
+        found.mail = true
+        localStorage.setItem("found", JSON.stringify(found))
+        found = JSON.parse(localStorage.getItem("found"))
+    }
+
+    function ssh(){
+        const sshString = "Whatcha doing in a browser? You can view this right from your CLI. Just type %cssh ssh.nikiktatarsov.dev%c\n\tTip: Use the port specified by the following hexadecimal number: %c0x1A2B"
+        console.log(sshString, "color:#61afef;", "", "color:#61afef;")
+        found.ssh = true
+        localStorage.setItem("found", JSON.stringify(found))
+        found = JSON.parse(localStorage.getItem("found"))
+    }
+
+    function help() {
+        const mailDesc = found.mail ? "Displays an alternative way to contact me" : "?????"
+        const javaDesc = found.java ? "Returns a greeting in Java" : "?????"
+        const sshDesc = found.ssh ? "Connect to my server using SSH" : "?????"
+        const shrekDesc = found.shrek ? "Returns a Shrek ASCII art" : "?????"
+        console.log(`Possible commands:\n\n
+    %chelp%c - Displays this message\n
+    %cmail%c - ${mailDesc}\n
+    %cjava%c - ${javaDesc}\n
+    %cssh%c - ${sshDesc}\n
+    %cshrek%c - ${shrekDesc}\n`,
+            "font-size: 1rem; font-weight: bold; color: #20C20E;", "font-size: 1rem; font-weight: regular;", "font-size: 1rem; font-weight: bold; color: #20C20E;", "font-size: 1rem; font-weight: regular;", "font-size: 1rem; font-weight: bold; color: #20C20E;", "font-size: 1rem; font-weight: regular;", "font-size: 1rem; font-weight: bold; color: #20C20E;", "font-size: 1rem; font-weight: regular;", "font-size: 1rem; font-weight: bold; color: #20C20E;", "font-size: 1rem; font-weight: regular;")
+    }
+
+    Object.defineProperty(globalThis, 'help', {get: help});
+    Object.defineProperty(globalThis, 'shrek', {get: shrek});
+    Object.defineProperty(globalThis, 'java', {get: java});
+    Object.defineProperty(globalThis, 'mail', {get: mail});
+    Object.defineProperty(globalThis, 'ssh', {get: ssh});
+
+    Object.defineProperty(globalThis, 'clear', {get: () => console.clear()});
+
+
+</script>
