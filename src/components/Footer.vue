@@ -1,6 +1,6 @@
 <template>
     <section class="animate">
-        <div>Created by Nikita Tarasov in 2023</div>
+        <div>Created by Nikita Tarasov in 2024</div>
         <div>
             <button>
                 <a href="https://stackoverflow.com/users/19864865/nikita-t1" aria-label="See my StackOverflow Profile">
