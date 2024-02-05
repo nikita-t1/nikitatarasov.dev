@@ -71,10 +71,6 @@ const skillTrees = [
         "link": "https://nuxt.com/"
       },
       {
-        "name": "Prisma",
-        "link": "https://www.prisma.io/"
-      },
-      {
         "name": "Spring Boot",
         "link": "https://spring.io/projects/spring-boot"
       },
