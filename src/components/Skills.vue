@@ -34,8 +34,8 @@ const skillTrees = [
         "link": "https://developer.mozilla.org/en-US/docs/Web/HTML?retiredLocale=de"
       },
       {
-        "name": "CSS",
-        "link": "https://developer.mozilla.org/en-US/docs/Web/CSS?retiredLocale=de"
+        "name": "TailwindCSS",
+        "link": "https://tailwindcss.com/"
       },
       {
         "name": "Java",
