@@ -138,6 +138,8 @@ const skillTrees = [
 </script>
 
 <style scoped>
+@reference "../styles/global.css";
+
 section {
   opacity: 0;
   transform: translateY(50px);

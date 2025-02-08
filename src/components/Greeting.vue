@@ -30,8 +30,10 @@ onMounted(() => {
 </script>
 
 <style scoped>
+@reference "../styles/global.css";
+
 #main {
-    @apply h-screen flex flex-col justify-evenly px-4 sm:px-24 py-36 sm:text-xl mx-auto max-w-screen-xl leading-10 justify-self-center content-center bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50
+    @apply h-screen flex flex-col justify-evenly px-4 py-36 sm:px-24  sm:text-xl mx-auto max-w-screen-xl leading-10 justify-self-center content-center bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50
 }
 
 a {

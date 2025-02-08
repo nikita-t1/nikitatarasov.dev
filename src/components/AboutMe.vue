@@ -15,7 +15,6 @@
             politics, but occasionally I also read some science fiction or even romance novels. You can follow my
             reading progress on <a href="https://www.goodreads.com/user/show/143627750-nikita">Goodreads</a>.
             <br><br>
-
         </div>
     </section>
 </template>
@@ -25,6 +24,8 @@
 </script>
 
 <style scoped>
+@reference "../styles/global.css";
+
 a {
     @apply relative before:bg-blue-500
 }

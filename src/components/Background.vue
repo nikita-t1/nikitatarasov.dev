@@ -25,6 +25,7 @@
 </script>
 
 <style scoped>
+@reference "../styles/global.css";
 
 section {
     @apply flex flex-col md:flex-row items-center py-20 max-w-screen-xl leading-10 mx-auto justify-center px-4 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50

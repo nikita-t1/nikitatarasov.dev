@@ -40,6 +40,8 @@
 </script>
 
 <style scoped>
+@reference "../styles/global.css";
+
 section {
     @apply flex flex-col sm:flex-row leading-6 md:leading-10  place-items-center justify-between text-xs px-4 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50
 }

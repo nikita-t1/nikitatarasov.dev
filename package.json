@@ -11,12 +11,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/tailwind": "^2.0.2",
-    "@astrojs/vue": "^1.1.0",
-    "animated-cursor": "^1.1.1",
-    "astro": "^1.9.2",
-    "astro-icon": "^0.7.3",
-    "tailwindcss": "^3.1.8",
+    "@astrojs/vue": "^5.0.6",
+    "@tailwindcss/vite": "^4.0.4",
+    "animated-cursor": "^1.2.0",
+    "astro": "^5.2.5",
+    "astro-icon": "^1.1.5",
+    "tailwindcss": "^4.0.4",
     "vue": "^3.2.40"
   }
 }

@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-uwu-surface: #ffe4e1;
+    --color-uwu-primary: #ff69b4;
+    --color-uwu-secondary: #ffe4e1;
+    --color-uwu-accent: #ff69b4;
+
+    --font-uwu: "Comic Sans";
+}
