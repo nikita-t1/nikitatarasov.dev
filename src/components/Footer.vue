@@ -1,6 +1,10 @@
 <template>
     <section class="animate">
-        <div>Created by Nikita Tarasov in 2024</div>
+<!--        <div>Created by Nikita Tarasov in 2023 - 2025</div>-->
+        <span class="flex justify-between gap-4 sm:flex-row flex-col place-items-center">
+            <span class="">Created by Nikita Tarasov in 2023</span>
+            <span class="text-gray-700 ">Last updated in {{currentYear}}</span>
+        </span>
         <div>
             <button>
                 <a href="https://stackoverflow.com/users/19864865/nikita-t1" aria-label="See my StackOverflow Profile">
@@ -36,6 +40,7 @@
 </template>
 
 <script setup>
+const currentYear = new Date().getFullYear()
 
 </script>
 
