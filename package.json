@@ -14,7 +14,7 @@
     "@astrojs/vue": "^5.0.6",
     "@tailwindcss/vite": "^4.0.4",
     "animated-cursor": "^1.2.0",
-    "astro": "^5.2.5",
+    "astro": "^5.15.9",
     "astro-icon": "^1.1.5",
     "tailwindcss": "^4.0.4",
     "vue": "^3.2.40"
