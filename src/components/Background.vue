@@ -28,7 +28,7 @@
 @reference "../styles/global.css";
 
 section {
-    @apply flex flex-col md:flex-row items-center py-20 max-w-screen-xl leading-10 mx-auto justify-center px-4 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50
+    @apply flex flex-col md:flex-row items-center py-20 max-w-7xl leading-10 mx-auto justify-center px-4 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50
 }
 
 section {
@@ -47,6 +47,6 @@ section.animate {
 }
 
 #description {
-    @apply text-sm max-w-md basis-2/3
+    @apply text-sm max-w-lg basis-2/3
 }
 </style>

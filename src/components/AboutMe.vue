@@ -64,6 +64,6 @@ section.animate {
 }
 
 #description {
-    @apply text-sm max-w-md basis-2/3
+    @apply text-sm max-w-lg basis-2/3
 }
 </style>

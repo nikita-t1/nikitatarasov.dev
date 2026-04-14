@@ -1,12 +1,12 @@
 <template>
   <section class="animate flex flex-col md:flex-row items-center py-20 max-w-screen-xl leading-10 mx-auto justify-center px-4 bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-50">
     <div class="md:pr-24 place-self-start basis-1/3 tracking-widest font-bold">Skills</div>
-    <div class="text-sm max-w-md basis-2/3 w-full mt-6 md:mt-0">
+    <div class="text-sm max-w-lg basis-2/3 w-full mt-6 md:mt-0">
       <div class="flex flex-col sm:flex-row justify-between">
         <div v-for="skillTree in skillTrees" class="border p-1.5 rounded w-full mx-1 my-1 sm:my-0 hover:border-blue-500 duration-500 transition-all">
           <p class="font-semibold border-b w-full border-double sm:border-0 mb-4 dark:border-gray-700"> {{ skillTree.title }}</p>
           <ul>
-            <li v-for="skill in skillTree.skills" class="text-xs my-1.5 ml-6 sm:ml-0">
+            <li v-for="skill in skillTree.skills" class="text-xs my-2 ml-6 sm:ml-0">
               <a :href="skill.link" target="_blank">{{ skill.name }}</a>
             </li>
           </ul>
